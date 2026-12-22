@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download and Rate Resources</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    padding: 20px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.resource {
+    background: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+input {
+    padding: 9px;
+    width: 65px;
+}
+
+.message {
+    color: green;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Available Study Resources</h2>
+
+<div id="resources"></div>
+
+</div>
+
+<script>
+
+const resources = [
+{
+id: 1,
+title: "Data Structures and Algorithms",
+course: "CS201",
+department: "Computer Science",
+year: 2,
+category: "Module",
+uploader: "Abebe",
+rating: 4.5,
+votes: 2,
+description: "Study notes covering arrays, stacks, queues and trees."
+},
+{
+id: 2,
+title: "Software Engineering Notes",
+course: "SE302",
+department: "Software Engineering",
+year: 3,
+category: "Lecture Notes",
+uploader: "Student AA",
+rating: 4.8,
+votes: 5,
+description: "Notes covering Agile, Scrum and software development."
+},
+{
+id: 3,
+title: "Applied Mathematics Exam",
+course: "MATH102",
+department: "Mathematics",
+year: 1,
+category: "Past Exam",
+uploader: "Student AB",
+rating: 4.0,
+votes: 3,
+description: "Practice questions for mathematics."
+}
+];
+
+function displayResources() {
+
+const container = document.getElementById("resources");
+
+container.innerHTML = "";
+
+resources.forEach(resource => {
+
+container.innerHTML += `
+<div class="resource">
+
+<h3>${resource.title}</h3>
+
+<p><b>Course:</b> ${resource.course}</p>
+<p><b>Department:</b> ${resource.department}</p>
+<p><b>Academic Year:</b> ${resource.year}</p>
+<p><b>Category:</b> ${resource.category}</p>
+<p><b>Uploader:</b> ${resource.uploader}</p>
+
+<p><b>Average Rating:</b>
+<span id="rating-${resource.id}">
+${resource.rating.toFixed(1)}
+</span> / 5
+</p>
+
+<p><b>Total Votes:</b>
+<span id="votes-${resource.id}">
+${resource.votes}
+</span>
+</p>
+
+<p>${resource.description}</p>
+
+<button onclick="downloadResource(${resource.id})">
+Download Resource
+</button>
+
+<br><br>
+
+<label>Rate this resource (0–5):</label>
+
+<input type="number"
+id="input-${resource.id}"
+min="0" max="5" step="1">
+
+<button onclick="rateResource(${resource.id})">
+Submit Rating
+</button>
+
+<p class="message" id="message-${resource.id}"></p>
+
+</div>
+`;
+
+});
+
+}
+
+function downloadResource(id) {
+
+const resource = resources.find(r => r.id === id);
+
+const content =
+"RESOURCE: " + resource.title + "\n" +
+"Course: " + resource.course + "\n" +
+"Department: " + resource.department + "\n" +
+"Academic Year: " + resource.year + "\n" +
+"Category: " + resource.category + "\n" +
+"Uploader: " + resource.uploader + "\n\n" +
+"Description: " + resource.description;
+
+const file = new Blob([content], {
+type: "text/plain"
+});
+
+const url = URL.createObjectURL(file);
+
+const link = document.createElement("a");
+
+link.href = url;
+link.download = resource.title + ".txt";
+
+document.body.appendChild(link);
+link.click();
+link.remove();
+
+URL.revokeObjectURL(url);
+
+document.getElementById("message-" + id).textContent =
+"Download started successfully!";
+
+}
+
+function rateResource(id) {
+
+const resource = resources.find(r => r.id === id);
+
+const input = document.getElementById("input-" + id);
+
+const rating = Number(input.value);
+
+if (input.value === "" ||
+!Number.isInteger(rating) ||
+rating < 0 || rating > 5) {
+
+alert("Please enter a valid rating from 0 to 5.");
+return;
+
+}
+
+resource.rating =
+((resource.rating * resource.votes) + rating) /
+(resource.votes + 1);
+
+resource.votes++;
+
+document.getElementById("rating-" + id).textContent =
+resource.rating.toFixed(1);
+
+document.getElementById("votes-" + id).textContent =
+resource.votes;
+
+document.getElementById("message-" + id).textContent =
+"Thank you! Your rating has been submitted.";
+
+input.value = "";
+
+}
+
+displayResources();
+
+</script>
+
+</body>
+</html>
