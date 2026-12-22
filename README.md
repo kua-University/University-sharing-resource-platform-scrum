@@ -1,141 +1,121 @@
-Group 7-University Students Resource Sharing Platform
+Group 7 — University Students Resource Sharing Platform
+
+Institution: Addis Ababa Science and Technology University (AASTU) | GitHub Org: KUA University
+Project: Students Resource Sharing Platform
+Methodology: Agile Scrum
 
 1. Project Overview
 
-The Students Resource Sharing Platform is a collaborative platform designed to help university students share, access, and discover academic learning resources easily.
-
-Students often face difficulties finding relevant study materials, lecture notes, textbooks, assignments, and other educational resources. This project aims to address this problem by providing a centralized platform where students can upload, download, search, and share academic resources with their peers.
-
-The platform encourages collaboration, knowledge sharing, and peer-to-peer learning within the university community.
+The Students Resource Sharing Platform is a collaborative web platform designed to help university students share, access, and discover academic learning resources easily.
+Students often face difficulties finding relevant study materials, lecture notes, past exams, textbooks, and study guides across different departments and academic years. This project addresses that challenge by providing a centralized hub where students can upload, search, filter, download, and rate academic resources with their peers—promoting collaboration, knowledge sharing, and peer-to-peer learning within the AASTU community.
 
 2. Product Goal
 
-To develop a user friendly and accessible platform that enables university students to share and access academic resources efficiently, promoting collaborative learning and improving access to educational materials.
+To develop a user-friendly, centralized, and accessible platform that enables university students to share, discover, and evaluate academic resources efficiently—promoting collaborative learning and improving access to quality educational materials.
 
 3. Key Features
 
-The planned features of the platform include:
-
-- Student Registration: Allow students to create accounts and access the platform.
-- Resource Upload: Enable students to upload academic materials such as lecture notes, PDFs, textbooks, and assignments.
-- Resource Download: Allow students to access and download shared learning materials.
-- Resource Search: Enable students to search for resources by title, course, subject, or category.
-- Resource Categorization: Organize resources according to departments, courses, and subjects.
-- Resource Management: Allow students to manage their uploaded resources.
+• Student Registration: Allows students to create accounts with unique username validation and access the platform.
+• Student Login: Authenticates registered students to manage and share resources.
+• Resource Upload: Enables students to upload academic materials (Modules, PPTs, Past Exams, Study Guides) categorized by course, department, and academic year (1–5).
+• Resource Search & Filtering: Enables students to search resources by course keyword and filter by department, academic year, or resource type.
+• Resource Directory & View: Displays all available resources with sorting options (by year, rating, or title).
+• Resource Download & Rating: Allows students to download shared materials and rate them on a 0–5 scale.
 
 4. Scrum Team Organization
 
-The project follows the Agile Scrum framework, with team members organized into the following roles:
+The project follows the Agile Scrum framework, with Group 7 members organized into the following roles:
 
 Product Owner (PO)
 
-- Name: [Abraham Asfaw]
-- Responsibilities:
-  - Define and communicate the Product Goal.
-  - Manage and prioritize the Product Backlog.
-  - Clarify product requirements.
-  - Ensure the platform delivers value to students.
+• Name: Abraham Asfaw
+• Responsibilities:
+	• Define and communicate the Product Goal.
+	• Manage and prioritize the Product Backlog.
+	• Clarify product requirements and acceptance criteria.
+	• Ensure the platform delivers maximum value to students.
 
 Scrum Master (SM)
 
-- Name: [Afomia Simenew]
-- Responsibilities:
-  - Facilitate Scrum events and activities.
-  - Support effective team collaboration.
-  - Help identify and remove obstacles.
-  - Ensure the team follows Scrum principles.
+• Name: Afomia Simenew
+• Responsibilities:
+	• Facilitate Scrum events and Sprint activities.
+	• Support effective team collaboration across Dev Teams.
+	• Identify and remove workflow or Git impediments.
+	• Ensure the team follows Scrum principles and board rules.
 
-Development Team 1 – User Management
+Development Team 1 — User Management
 
-- [Member 1 – Abraham Asfaw]
-- [Member 2 – Ali Gimour]
+• Members: Abraham Asfaw, Ali Gimour
+• Responsibilities:
+	• Student registration and login authentication (register.html, login.html).
+	• User profile and account validation logic.
 
-Responsibilities:
+Development Team 2 — Resource Management
 
-- Student registration and login.
-- User profile management.
-- User-related functionality.
+• Members: Adonay B/Meskel, Afomia Simenew, Efrem Welu
+• Responsibilities:
+	• Resource uploading and directory viewing (upload.html, view_resources.html).
+	• Resource search, filtering, downloading, and rating (search.html, download_rate.html).
 
-Development Team 2 – Resource Management
+5. Sprint 1 Plan & Definition of Done
 
-- [Member 1 – Adonay B/Meskel]
-- [Member 2 – Afomia Simenew]
-- [Member 3 – Efrem Welu]
 
-Responsibilities:
+Sprint 1 Backlog Overview
 
-- Resource uploading and downloading.
-- Resource searching.
-- Resource categorization and management.
 
-5. Development Methodology
+Issue	User Story	Assigned Team	Status
+#1
+	Student Registration	Dev Team 1	Sprint Scope
+#2
+	Student Login	Dev Team 1	Sprint Scope
+#3
+	Upload Academic Resource	Dev Team 1 / Dev Team 2	Sprint Scope
+#4
+	Search & Filter Resources	Dev Team 2	Sprint Scope
+#5
+	Download & Rate Resource	Dev Team 2	Product Backlog
+#6
+	View All Resources Directory	Dev Team 2	Product Backlog
 
-The project uses the Agile Scrum framework to organize development into short, manageable Sprints.
 
-The team uses GitHub to manage project activities and collaborate throughout development.
+Definition of Done (DoD)
 
-The following GitHub features are used:
+A User Story is considered Done only when:
+1. Code is implemented cleanly on a dedicated feature/* branch.
+2. A Pull Request is opened with a clear description and Closes #<issue-number>.
+3. At least one teammate reviews and approves the Pull Request.
+4. The Pull Request is merged into main, automatically moving the card to Done on the GitHub Project Board.
 
-- GitHub Issues: To create and track user stories and development tasks.
-- GitHub Projects: To organize and monitor the Sprint workflow.
-- Git Branches: To allow developers to work independently on different features.
-- Pull Requests: To review contributions before merging them into the main branch.
+6. Development Methodology & GitHub Workflow
 
-6. Technologies and Tools
+The team uses Agile Scrum organized into short Sprints and managed collaboratively on GitHub:
+• GitHub Issues: Track User Stories and acceptance criteria.
+• GitHub Projects: 5-column Sprint Board (Backlog, Sprint To-Do, In Progress, In Review, Done).
+• Git Branches: Isolated feature branches (feature/*) so developers work independently without conflicts.
+• Pull Requests: Peer code reviews linked to Issues (Closes #<number>) prior to merging into main.
 
-The project development may use the following technologies and tools:
+7. Technologies & Tools
 
-- Git and GitHub: Version control and team collaboration.
-- GitHub Projects: Sprint and task management.
-- HTML, CSS, and JavaScript: Frontend development.
-- Backend Technologies: To be determined based on project requirements.
-- Database: To be determined based on project requirements.
-
-7. Project Scope
-
-The initial scope focuses on developing the essential functionality of the platform, including user management, academic resource sharing, searching, and downloading resources.
-
-Additional features and improvements may be introduced in subsequent development Sprints.
+• Version Control & Collaboration: Git & GitHub
+• Agile Project Management: GitHub Projects (Kanban Board) & GitHub Issues
+• Frontend Development: HTML5, CSS3, and Vanilla JavaScript
+• Future Enhancements: Backend API and persistent database integration in upcoming Sprints
 
 8. Repository Structure
 
-The repository will be organized as the project develops.
+Show Code
+Download diagram SVG
 
-students-resource-sharing-platform/
+9. Contribution Workflow
 
-├── README.md                  # Product Goal, Project Scope, Scrum Team Roles & Sprint Overview
-├── auth/                      # Module 1: Account Authentication (Dev Team 1: AB, A)
-│   ├── register.html          # Student registration form & validation (#1)
-│   └── login.html             # Student login interface & credential check (#2)
-├── resources/                 # Module 2–4: Resource Management & Discovery
-│   ├── upload.html            # Upload academic study materials (#3 — Dev Team 1)
-│   ├── search.html            # Course search & year/dept/type filters (#4 — Dev Team 2)
-│   ├── download_rate.html     # Download study materials & 0–5 star rating (#5 — Dev Team 2)
-│   └── view_resources.html    # Full resource directory & sorting (#6 — Dev Team 2)
-└── docs/                      # Optional: Project Scope & Sprint artifacts
-    └── project-scope.md       # Detailed in-scope, out-of-scope & Definition of Done
-
-9. Contribution
-
-All team members are encouraged to contribute through the following workflow:
-
-1. Select an assigned GitHub Issue.
-2. Create a feature branch.
-3. Implement the assigned functionality.
-4. Commit and push changes.
-5. Create a Pull Request linked to the corresponding Issue.
-6. Participate in code review.
-7. Merge approved changes into the main branch.
-
+All team members contribute using the following Scrum + Git loop:
+1. Pick an assigned GitHub Issue from Sprint To-Do and move it to In Progress.
+2. Create a new feature branch from main (e.g., feature/student-login).
+3. Implement and commit the assigned feature.
+4. Open a Pull Request into main referencing the Issue (Closes #<issue-number>) and move the card to In Review.
+5. Complete peer code review and merge into main to move the task to Done.
 
 10. Project Status
 
-Currently, the project is in its initial development and Scrum simulation phase.
-
-The team is organizing requirements, creating the Product Backlog, and preparing for Sprint development.
-
-
-Institution: KUA University
-
-Project: Students Resource Sharing Platform
-Methodology: Agile Scrum
+Active — Sprint 1 Simulation: The Scrum team is formed, the Product Backlog (6 User Stories) is prioritized on the GitHub Project Board, and feature branches are being reviewed and merged into main.
