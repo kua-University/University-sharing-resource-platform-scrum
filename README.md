@@ -1,144 +1,150 @@
-Students Resource Sharing Platform
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration — Group 7 University Resource Sharing Platform</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 400px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #1f2937;
+      text-align: center;
+    }
+    p.subtitle {
+      text-align: center;
+      color: #6b7280;
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.4rem;
+      font-weight: bold;
+      color: #374151;
+    }
+    input {
+      width: 100%;
+      padding: 0.65rem;
+      margin-bottom: 1rem;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    button {
+      width: 100%;
+      padding: 0.75rem;
+      background-color: #2563eb;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+    .message {
+      margin-top: 1rem;
+      padding: 0.75rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      display: none;
+    }
+    .error {
+      background-color: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #f87171;
+    }
+    .success {
+      background-color: #dcfce7;
+      color: #166534;
+      border: 1px solid #4ade80;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Student Registration</h2>
+    <p class="subtitle">Group 7 — University Sharing Resource Platform</p>
 
-1. Project Overview
+    <form id="registerForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter your student username" />
 
-The Students Resource Sharing Platform is a collaborative platform designed to help university students share, access, and discover academic learning resources easily.
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Create a password" />
 
-Students often face difficulties finding relevant study materials, lecture notes, textbooks, assignments, and other educational resources. This project aims to address this problem by providing a centralized platform where students can upload, download, search, and share academic resources with their peers.
+      <button type="submit">Register Account</button>
+    </form>
 
-The platform encourages collaboration, knowledge sharing, and peer-to-peer learning within the university community.
+    <div id="feedback" class="message"></div>
+  </div>
 
-2. Product Goal
+  <script>
+    const MAX_USERS = 2000;
+    const users = [
+      { username: "abebe", password: "123", uploadCount: 0 }
+    ];
 
-To develop a user friendly and accessible platform that enables university students to share and access academic resources efficiently, promoting collaborative learning and improving access to educational materials.
+    const form = document.getElementById("registerForm");
+    const feedback = document.getElementById("feedback");
 
-3. Key Features
+    function showMessage(text, isError) {
+      feedback.textContent = text;
+      feedback.className = "message " + (isError ? "error" : "success");
+      feedback.style.display = "block";
+    }
 
-The planned features of the platform include:
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
 
-- Student Registration: Allow students to create accounts and access the platform.
-- Resource Upload: Enable students to upload academic materials such as lecture notes, PDFs, textbooks, and assignments.
-- Resource Download: Allow students to access and download shared learning materials.
-- Resource Search: Enable students to search for resources by title, course, subject, or category.
-- Resource Categorization: Organize resources according to departments, courses, and subjects.
-- Resource Management: Allow students to manage their uploaded resources.
+      if (users.length >= MAX_USERS) {
+        showMessage("Error: System is full.", true);
+        return;
+      }
 
-4. Scrum Team Organization
+      const username = document.getElementById("username").value.trim();
+      const password = document.getElementById("password").value.trim();
 
-The project follows the Agile Scrum framework, with team members organized into the following roles:
+      if (!username || !password) {
+        showMessage("Error: Fields cannot be empty.", true);
+        return;
+      }
 
-Product Owner (PO)
+      const exists = users.some(
+        (u) => u.username.toLowerCase() === username.toLowerCase()
+      );
 
-- Name: [Abraham Asfaw]
-- GitHub Username: [Username]
-- Responsibilities:
-  - Define and communicate the Product Goal.
-  - Manage and prioritize the Product Backlog.
-  - Clarify product requirements.
-  - Ensure the platform delivers value to students.
+      if (exists) {
+        showMessage("Error: Username already taken.", true);
+        return;
+      }
 
-Scrum Master (SM)
-
-- Name: [Afomia Simenew]
-- GitHub Username: [Username]
-- Responsibilities:
-  - Facilitate Scrum events and activities.
-  - Support effective team collaboration.
-  - Help identify and remove obstacles.
-  - Ensure the team follows Scrum principles.
-
-Development Team 1 – User Management
-
-- [Member 1 – GitHub Username]
-- [Member 2 – GitHub Username]
-
-Responsibilities:
-
-- Student registration and login.
-- User profile management.
-- User-related functionality.
-
-Development Team 2 – Resource Management
-
-- [Member 1 – GitHub Username]
-- [Member 2 – GitHub Username]
-
-Responsibilities:
-
-- Resource uploading and downloading.
-- Resource searching.
-- Resource categorization and management.
-
-5. Development Methodology
-
-The project uses the Agile Scrum framework to organize development into short, manageable Sprints.
-
-The team uses GitHub to manage project activities and collaborate throughout development.
-
-The following GitHub features are used:
-
-- GitHub Issues: To create and track user stories and development tasks.
-- GitHub Projects: To organize and monitor the Sprint workflow.
-- Git Branches: To allow developers to work independently on different features.
-- Pull Requests: To review contributions before merging them into the main branch.
-
-6. Technologies and Tools
-
-The project development may use the following technologies and tools:
-
-- Git and GitHub: Version control and team collaboration.
-- GitHub Projects: Sprint and task management.
-- HTML, CSS, and JavaScript: Frontend development.
-- Backend Technologies: To be determined based on project requirements.
-- Database: To be determined based on project requirements.
-
-7. Project Scope
-
-The initial scope focuses on developing the essential functionality of the platform, including user management, academic resource sharing, searching, and downloading resources.
-
-Additional features and improvements may be introduced in subsequent development Sprints.
-
-8. Repository Structure
-
-The repository will be organized as the project develops.
-
-students-resource-sharing-platform/
-
-│
-
-├── README.md
-
-├── frontend/
-
-├── backend/
-
-├── docs/
-
-└── .gitignore
-
-9. Contribution
-
-All team members are encouraged to contribute through the following workflow:
-
-1. Select an assigned GitHub Issue.
-2. Create a feature branch.
-3. Implement the assigned functionality.
-4. Commit and push changes.
-5. Create a Pull Request linked to the corresponding Issue.
-6. Participate in code review.
-7. Merge approved changes into the main branch.
-
-
-10. Project Status
-
-Currently, the project is in its initial development and Scrum simulation phase.
-
-The team is organizing requirements, creating the Product Backlog, and preparing for Sprint development.
-
-
-Developed by: Adonay B/meskel
-
-Institution: KUA University
-
-Project: Students Resource Sharing Platform
-Methodology: Agile Scrum
+      users.push({ username: username, password: password, uploadCount: 0 });
+      showMessage("Registration successful! Welcome, " + username + ".", false);
+      form.reset();
+    });
+  </script>
+</body>
+</html>
