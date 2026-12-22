@@ -1,0 +1,150 @@
+/* 1. Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* 3. Website header */
+header {
+    background-color: #123b65;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+    font-size: 28px;
+}
+
+/* 4. Main content */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* 5. Search and results sections */
+.search-section,
+.results-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+h2 {
+    color: #123b65;
+    margin-bottom: 10px;
+}
+
+/* 6. Search input and button */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 13px 25px;
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #0e4e83;
+}
+
+/* 7. Category filter */
+.filter-section {
+    margin-top: 20px;
+}
+
+.filter-section select {
+    padding: 10px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* 8. Resource results */
+#resourceList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* 9. Individual resource cards */
+.resource-card {
+    border: 1px solid #ddd;
+    padding: 18px;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.resource-card h3 {
+    color: #1769aa;
+    margin-bottom: 10px;
+}
+
+/* 10. Category label */
+.category {
+    display: inline-block;
+    background-color: #e7f1fb;
+    color: #1769aa;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+/* 11. No results message */
+#noResults {
+    text-align: center;
+    color: #d33;
+    margin-top: 20px;
+}
+
+/* 12. Website footer */
+footer {
+    background-color: #123b65;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* 13. Responsive design for mobile phones */
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .filter-section select {
+        display: block;
+        margin: 10px 0;
+        width: 100%;
+    }
+}
