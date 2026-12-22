@@ -1,8 +1,12 @@
-Group 7 — University Students Resource Sharing Platform
 
-Institution: Addis Ababa Science and Technology University (AASTU) | GitHub Org: KUA University
-Project: Students Resource Sharing Platform
-Methodology: Agile Scrum
+<h1 style="font-size: 28px; text-align: center; color: #1e40af;">
+  Group 7 — University Students Resource Sharing Platform
+</h1>
+<div align="center">
+  <h2>Institution: Addis Ababa Science and Technology University (AASTU) | GitHub Org: KUA University</h2>
+  <h2>Project: Students Resource Sharing Platform</h2>
+  <h3>Methodology: Agile Scrum</h3>
+</div>
 
 1. Project Overview
 
@@ -57,26 +61,29 @@ Development Team 2 — Resource Management
 • Responsibilities:
 	• Resource uploading and directory viewing (upload.html, view_resources.html).
 	• Resource search, filtering, downloading, and rating (search.html, download_rate.html).
+	
+| Role | Team Member(s) | Responsibilities |
+| :--- | :--- | :--- |
+| **Product Owner (PO)** | Abraham Asfaw | Defines Product Goal, prioritizes Product Backlog, clarifies requirements. |
+| **Scrum Master (SM)** | Afomia Simenew | Facilitates Scrum events, supports collaboration, removes obstacles. |
+| **Dev Team 1 (User Management)** | Abraham Asfaw, Ali Gimour | Implements student registration, login, and user profile management. |
+| **Dev Team 2 (Resource Management)** | Adonay B/Meskel, Afomia Simenew, Efrem Welu | Implements upload, search, categorization, view, and download/rating. |
+
 
 5. Sprint 1 Plan & Definition of Done
 
 
-Sprint 1 Backlog Overview
+### Sprint 1 Backlog Overview
 
+| Issue | User Story | Assigned Team | Status |
+| :--- | :--- | :--- | :--- |
+| **#1** | Student Registration | Dev Team 1 | Sprint Scope |
+| **#2** | Student Login | Dev Team 1 | Sprint Scope |
+| **#3** | Upload Academic Resource | Dev Team 1 / Dev Team 2 | Sprint Scope |
+| **#4** | Search & Filter Resources | Dev Team 2 | Sprint Scope |
+| **#5** | Download & Rate Resource | Dev Team 2 | Product Backlog |
+| **#6** | View All Resources Directory | Dev Team 2 | Product Backlog |
 
-Issue	User Story	Assigned Team	Status
-#1
-	Student Registration	Dev Team 1	Sprint Scope
-#2
-	Student Login	Dev Team 1	Sprint Scope
-#3
-	Upload Academic Resource	Dev Team 1 / Dev Team 2	Sprint Scope
-#4
-	Search & Filter Resources	Dev Team 2	Sprint Scope
-#5
-	Download & Rate Resource	Dev Team 2	Product Backlog
-#6
-	View All Resources Directory	Dev Team 2	Product Backlog
 
 
 Definition of Done (DoD)
