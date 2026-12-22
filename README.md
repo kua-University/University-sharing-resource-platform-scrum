@@ -11,11 +11,11 @@
 1. Project Overview
 
 The Students Resource Sharing Platform is a collaborative web platform designed to help university students share, access, and discover academic learning resources easily.
-Students often face difficulties finding relevant study materials, lecture notes, past exams, textbooks, and study guides across different departments and academic years. This project addresses that challenge by providing a centralized hub where students can upload, search, filter, download, and rate academic resources with their peers—promoting collaboration, knowledge sharing, and peer-to-peer learning within the AASTU community.
+Students often face difficulties finding relevant study materials, lecture notes, past exams, textbooks, and study guides across different departments and academic years. This project addresses that challenge by providing a centralized hub where students can upload, search, filter, download, and rate academic resources with their peers promoting collaboration, knowledge sharing, and peer-to-peer learning within the AASTU community.
 
 2. Product Goal
 
-To develop a user-friendly, centralized, and accessible platform that enables university students to share, discover, and evaluate academic resources efficiently—promoting collaborative learning and improving access to quality educational materials.
+To develop a user-friendly, centralized, and accessible platform that enables university students to share, discover, and evaluate academic resources efficiently promoting collaborative learning and improving access to quality educational materials.
 
 3. Key Features
 
@@ -126,3 +126,7 @@ All team members contribute using the following Scrum + Git loop:
 10. Project Status
 
 Active — Sprint 1 Simulation: The Scrum team is formed, the Product Backlog (6 User Stories) is prioritized on the GitHub Project Board, and feature branches are being reviewed and merged into main.
+Currently, the project is in its initial development and Scrum simulation phase.
+The team is organizing requirements, creating the Product Backlog, and preparing for Sprint development
+
+Institution: KUA University
