@@ -10,7 +10,7 @@
 ---
 
 ## 1. Lab Scope & Personal Implementation Overview
-This document captures my independent hands-on execution across the three core modules of Laboratory 02. Rather than treating each topic in isolation, I approached the exercises as an integrated software delivery pipeline—moving from local source control and remote collaboration to system architecture modeling, automated static analysis, and iterative Agile backlog planning.
+This document captures my independent hands-on execution across the three core modules of Laboratory 02. Rather than treating each topic in isolation, I approached the exercises as an integrated software delivery pipeline moving from local source control and remote collaboration to system architecture modeling, automated static analysis, and iterative Agile backlog planning.
 
 ---
 
