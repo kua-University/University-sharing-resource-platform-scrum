@@ -1,0 +1,41 @@
+# LABORATORY REPORT 02: VERSION CONTROL SYSTEMS, SDLC TOOLING, AND AGILE METHODOLOGIES
+
+| Field | Details |
+| :--- | :--- |
+| **Course Title** | Introduction to Software Engineering and Computing |
+| **Institution / Org** | Yuz-University (Group 7) |
+| **Target Repository** | `University-sharing-resource-platform-scrum` |
+| **Date of Submission** | December 29, 2026 |
+| **Student Name & ID** | [Afomia Simenew] — [ETS0107/18] |
+
+---
+
+## 1. Executive Summary
+This report documents the technical execution and collaborative findings of Laboratory Exercise 02. In accordance with the lab guidelines, each team member first independently completed the foundational exercises across three core software engineering pillars: distributed version control (Git/GitHub), Software Development Life Cycle (SDLC) modeling and static code analysis, and Agile Scrum sprint planning. Following independent completion, the group convened to cross-examine technical bottlenecks, standardize resolutions, and consolidate our findings into this unified submission.
+
+---
+
+## 2. Summary of Individual Deliverables Completed
+Prior to group synthesis, every member independently executed and verified the following technical artifacts on their local workstations:
+* **Distributed Version Control (Git & GitHub):** Configured global Git user identities (`user.name` and `user.email`), initialized local repositories, authored initial `README.md` documentation, executed feature-branch workflows (`feature-add-content`), and practiced pull request reviews and merge-conflict resolution.
+* **SDLC Visual Modeling & Static Analysis:** Constructed three standardized Unified Modeling Language (UML) diagrams—a *Library Management System* Use Case diagram, a *To-Do List Application* Class diagram, and a *User Login Process* Activity diagram—alongside configuring **ESLint** (`npm install eslint --save-dev`) to audit and refactor non-compliant JavaScript code.
+* **Agile Sprint Artifacts:** Authored 5–7 structured user stories (*"As a [user], I want [goal], so that [benefit]"*) for an e-commerce platform, decomposed stories into actionable technical subtasks, and organized a prioritized Kanban/Scrum workflow board (`Backlog`, `To Do`, `In Progress`, `Done`).
+
+---
+
+## 3. Technical Challenges Encountered & Resolutions
+
+| Domain | Technical Challenge Encountered | Root Cause & Implemented Resolution |
+| :--- | :--- | :--- |
+| **Version Control (Git & GitHub)** | Repository upload blocks (`Uploads are disabled / require push access`) and local-to-remote branch divergence during pull request merges. | Resolved by accepting pending organization collaborator invitations, verifying repository write privileges, synchronizing local branches via `git pull origin main` prior to branching, and manually resolving `<<<<<<< HEAD` conflict markers. |
+| **SDLC Tooling (UML & ESLint)** | Ambiguity in defining UML actor-system boundaries and class multiplicity (`1` to `0..*`), alongside `npx eslint --init` initialization failures. | Standardized UML notation across all three diagrams using Draw.io/Lucidchart, and resolved ESLint CLI errors by initializing a valid Node.js `package.json` (`npm init -y`) prior to installing dev dependencies. |
+| **Agile Methodologies** | Drafting overly broad, multi-feature user stories and accurately estimating story points/hours for unfamiliar backend subtasks. | Applied strict story-splitting criteria to isolate single testable behaviors, and utilized team consensus during mock sprint planning to calibrate task estimates across UI, validation, database, and testing phases. |
+
+---
+
+## 4. Conclusion
+Completing both the individual laboratories and the collaborative review reinforced how modern software engineering relies on tightly integrated workflows. Establishing disciplined Git branching practices, precise UML specifications, automated linter guardrails, and granular Agile backlogs directly prepares our team for coordinated development on the **University Sharing Resource Platform**.
+
+---
+
+> **Note:** All individual practical exercises—including local Git repository configurations, branching/pull-request simulations, UML diagram designs (Use Case, Class, and Activity), ESLint static code analysis, and mock Agile user story boards—were independently verified by each group member prior to compiling this group summary. Supporting diagram files and artifacts are stored in the repository directory for reference.
