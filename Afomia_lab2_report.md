@@ -1,7 +1,7 @@
 # Technical Laboratory Reflection: Version Control, SDLC Modeling, and Agile Execution
 
 * **Student Name:** Afomia Simenew  
-* **Student ID:** ETS0107/16  
+* **Student ID:** ETS0107/18   
 * **Course:** Introduction to Software Engineering and Computing  
 * **Institution:** Addis Ababa Science and Technology University (`kua-University`)  
 * **Repository:** `University-sharing-resource-platform-scrum`  
