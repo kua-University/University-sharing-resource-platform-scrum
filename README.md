@@ -2,6 +2,7 @@
 The individual repository are found at : 
 - Abraham Asfaw : https://github.com/kua-University/abraham-repository
 - Efrem Welu : https://github.com/kua-University/efrem-lab-
+- Adonay B/meskel: https://github.com/kua-University/Adonay-B-meskel-my-first-repo
 <h1 style="font-size: 28px; text-align: center; color: #1e40af;">
   Group 7 — University Students Resource Sharing Platform
 </h1>
